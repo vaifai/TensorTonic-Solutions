@@ -26,6 +26,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 | [Implement Euclidean Distance](https://www.tensortonic.com/problems/euclidean-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Euclidean distance between equal-length NumPy vectors as the square root of summed squared differences. |
 | [Vector Norms](https://www.tensortonic.com/problems/la-vector-norms?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute L1, L2, and infinity norms for a one-dimensional NumPy vector and return them in a float64 array. |
 | [Implement Manhattan Distance](https://www.tensortonic.com/problems/manhattan-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Manhattan distance between equal-length vectors by summing absolute coordinate differences. |
+| [Matrix Transpose](https://www.tensortonic.com/problems/matrix-transpose?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement matrix transpose in NumPy without built-in transpose helpers, preserving rectangular shapes and the original input. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/vaifaipandey1996?utm_source=github&utm_medium=community&utm_campaign=solutions)
 <!-- tensortonic:end -->
