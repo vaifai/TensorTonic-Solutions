@@ -23,6 +23,7 @@ Verified machine learning implementations completed on [TensorTonic](https://www
 |---|---|
 | [Implement Cosine Similarity](https://www.tensortonic.com/problems/cosine-similarity?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement cosine similarity from scratch with NumPy. Covers dot products, Euclidean norms and zero-vector handling, with tests in the browser. |
 | [Implement Dot Product](https://www.tensortonic.com/problems/dot-product?utm_source=github&utm_medium=community&utm_campaign=solutions) | Implement the dot product of equal-length numeric vectors by summing element-wise products without library shortcuts. |
+| [Implement Euclidean Distance](https://www.tensortonic.com/problems/euclidean-distance?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute Euclidean distance between equal-length NumPy vectors as the square root of summed squared differences. |
 | [Vector Norms](https://www.tensortonic.com/problems/la-vector-norms?utm_source=github&utm_medium=community&utm_campaign=solutions) | Compute L1, L2, and infinity norms for a one-dimensional NumPy vector and return them in a float64 array. |
 
 View my verified ML profile: [TensorTonic profile](https://www.tensortonic.com/profile/vaifaipandey1996?utm_source=github&utm_medium=community&utm_campaign=solutions)
